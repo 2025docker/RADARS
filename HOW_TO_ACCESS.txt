@@ -1,0 +1,18 @@
+@echo off
+echo.
+echo To access from phone, use one of these methods:
+echo.
+echo METHOD 1 - Same WiFi (Free):
+echo   1. Run start.bat
+echo   2. Get your PC IP shown in black window
+echo   3. On phone browser: http://YOUR_PC_IP:5173
+echo.
+echo METHOD 2 - Internet (Use ngrok):
+echo   1. Download ngrok from https://ngrok.com
+echo   2. Run: ngrok http 5173
+echo   3. Use the HTTPS URL shown
+echo.
+echo If Method 1 not working, open CMD as Admin and run:
+echo   netsh advfirewall set allprofiles state off
+echo.
+pause

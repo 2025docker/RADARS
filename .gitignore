@@ -1,0 +1,13 @@
+# Node modules and build output
+frontend/node_modules/
+frontend/dist/
+
+# Local environment variables
+frontend/.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
